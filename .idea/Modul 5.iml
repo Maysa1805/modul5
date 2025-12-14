@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/demo_card/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_card/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_card/build" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_sizedbox/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_sizedbox/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_sizedbox/build" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_sizedbox2/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_sizedbox2/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/demo_sizedbox2/build" />
+      <excludeFolder url="file://$MODULE_DIR$/music_card/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/music_card/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/music_card/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
